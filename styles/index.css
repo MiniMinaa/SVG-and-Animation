@@ -1,7 +1,15 @@
 body {
- 
+    background: linear-gradient(#ffffff, #ffffff, #d098d2);
+    background-repeat: none;
+    background-attachment: fixed;
+    margin: 0px 150px 100px 150px;    
 }
-
+p {
+    display: flex;
+    align-items: center;
+    width: 500px;
+    color: rgb(255, 255, 255);
+}
 section {
     display: flex;
     flex-direction: row-reverse;
@@ -12,4 +20,35 @@ section {
     justify-content: center;
     color: rgb(248, 203, 244);
     font-size: 90px;
+}
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.image-box1 {
+    background: rgba(243, 188, 241, 0.749);
+    backdrop-filter: blur(10px);
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 100px;
+    transition: background 0.3s ease, transform 0.3s, box-shadow 0.3s ease; 
+    border-radius: 50px;
+}
+.image-box1:hover {
+    background: rgba(62, 158, 142, 0.852);
+    transform: scale(1.02);
+    box-shadow: 0 10px 25px rgba(149, 142, 142, 0.744);
+}
+.img1 {
+    width: 100px;
+    height: 100px;
+    border-radius: 50px;
+    animation: img1Zoom 3.5s ease infinite;
+}
+@keyframes img1Zoom {
+    0% {transform: scale(1);}
+    100% {transform: scale(1.1);}
 }
